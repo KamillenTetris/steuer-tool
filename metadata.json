@@ -1,0 +1,5 @@
+{
+  "name": "TaxTrackerDE",
+  "description": "Ein Tool für deutsche Arbeitnehmer zum Tracken von Homeoffice- und Bürotagen zur Optimierung der Werbungskosten (Anlage N).",
+  "requestFramePermissions": []
+}
